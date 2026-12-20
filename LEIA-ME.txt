@@ -1,0 +1,23 @@
+PROJETO ANDROID PRONTO PARA COMPILAR
+
+A pasta "android" e um projeto Android completo (Gradle). Nao precisa instalar nada de
+npm: as pastas de "node_modules" que ele usa ja estao aqui dentro. Nao mude a posicao
+das pastas "android" e "node_modules" (elas precisam ficar lado a lado).
+
+COMPILAR NO CELULAR
+- Abra a pasta "android" no seu programa de compilar e rode a tarefa: assembleDebug
+  (no terminal seria: cd android && ./gradlew assembleDebug)
+- O APK sai em: android/app/build/outputs/apk/debug/app-debug.apk
+- Requisitos: JDK 21, Android SDK 35 (build-tools 35) e Gradle 8.11.1
+  (o gradlew ja baixa o Gradle certo sozinho).
+- Dados do app: nome Ultron, id com.ultron.mobile, minSdk 23.
+
+PLANO B (sem compilar no celular): GitHub
+- Suba index.html e icon.png num repositorio e crie o arquivo .github/workflows/apk.yml
+  com o texto do apk.yml desta pasta. Aba Actions > Gerar APK > Run workflow.
+
+DEPOIS DE INSTALAR
+- Toque no botao do topo, escolha uma IA, cole a chave de API e pronto.
+- Toque no orbe para falar. O nome no topo troca entre Jarvis e Ultron.
+
+Se der erro ao compilar, copie a mensagem do erro e me mande.
